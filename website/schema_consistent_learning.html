@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rapid Neocortical Learning of Schema-Consistent Information — McClelland (2013)</title>
+<link rel="stylesheet" href="book_theme.css">
+<link rel="stylesheet" href="schema_tutorial.css">
+<script src="paper_navigation.js" defer></script>
+<script src="schema_tutorial_data.js" defer></script>
+<script src="schema_tutorial.js" defer></script>
+</head>
+<body class="schema-tutorial" data-paper="schema-2013">
+
+<aside class="tutorial-site-nav"><nav aria-label="Sections in this chapter">
+  <a id="nav-intro" href="#introduction" data-chapter="introduction">1. History &amp; Tse Experiment</a>
+  <a id="nav-model" href="#model" data-chapter="model">2. Interactive Model Lab</a>
+</nav></aside>
+<div class="layout">
+  <!-- CENTER CONTENT -->
+  <main class="main-content">
+
+    <!-- ==================== VIEW 1: HISTORY & ANIMATED TSE EXPERIMENT ==================== -->
+    <section id="introduction" class="view-section active">
+      <h1>Why Did a 48-Hour Rat Experiment Shake Memory Theory?</h1>
+      <p class="subtitle">From classic Complementary Learning Systems (1995) to McClelland's prior-knowledge revolution (2013)</p>
+
+
+      <div class="tutorial-resources" aria-label="Tutorial resources">
+        <a href="../notebooks/schema2013/mcclelland2013_tutorial.ipynb" download>Download tutorial notebook ↓</a>
+        <a href="../notebooks/schema2013/mcclelland2013_web_data.json" download>Tutorial data ↓</a>
+        <a href="../outputs/schema2013/full_v2/comparison.html">Earlier reproduction report</a>
+        <a href="schema_reproduction.html#introduction">Earlier result explorer</a>
+      </div>
+      <p class="integration-note">This chapter uses the supplied tutorial package and its own data. Its browser simulations are interactive demonstrations; the earlier reproduction report is a separate run.</p>
+      <h2 id="intro-history" style="margin-top:18px;">The 1995 Idea: Sticky Notes vs. an Encyclopedia</h2>
+      <p>
+        In 1995, McClelland, McNaughton &amp; O'Reilly proposed <em>Complementary Learning Systems (CLS)</em> theory to explain why the mammalian brain splits memory across two very different structures:
+      </p>
+
+      <div class="metaphor-grid">
+        <div class="metaphor-card hippo">
+          <h4>Hippocampus = Sticky Notes (Fast)</h4>
+          <p style="margin:0;">Captures single events immediately—like where you parked your car today or what you ate for lunch—using sparse, non-overlapping codes.</p>
+        </div>
+        <div class="metaphor-card cortex">
+          <h4>Neocortex = Encyclopedia (Slow)</h4>
+          <p style="margin:0;">Stores general world knowledge (<em>birds have feathers and fly; fish have scales and swim</em>) across <strong>shared synaptic connections</strong>.</p>
+        </div>
+      </div>
+
+      <p>
+        Why did the 1995 theory insist that the neocortex must learn <strong>slowly</strong>? Imagine meeting a <strong>penguin</strong>—a bird that swims instead of flying. If the neocortex aggressively rewires its shared connections to learn <em>penguin</em> in one burst, it corrupts the shared <em>bird → fly</em> pathway and forgets that robins and canaries fly! This breakdown is called <em>catastrophic interference</em>. To prevent it, the hippocampus had to replay new memories mixed with old ones (<em>interleaved replay</em>) over weeks or months.
+      </p>
+
+      <h2 id="intro-tse">The 2007–2011 Plot Twist: Tse et al.'s Flavor–Place Arena</h2>
+      <p>
+        Twelve years later, Dorothy Tse, Richard Morris, and colleagues ran a landmark rat experiment that seemed to break the "slow neocortex" rule. The task took place inside a square, sand-filled <strong>event arena</strong> ringed by wall landmarks and containing <strong>6 buried food wells</strong>, each hiding a differently flavored pellet. On each trial, a rat was given a tiny sample of one flavor inside the <strong>Start Box</strong> (e.g., <em>Flavor 2</em>) and then released into the arena to dig at the matching well.
+      </p>
+      <p>
+        <strong>Why compare two rooms side by side?</strong> To test whether a pre-existing mental map (a <strong>schema</strong>) lets the neocortex absorb new facts rapidly, the researchers contrasted three conditions across a familiar room (left) and a brand-new control room (right):
+      </p>
+      <div class="metaphor-grid" style="margin:12px 0 14px;">
+        <div class="metaphor-card cortex">
+          <h4>Left · Familiar Arena (OPA → NPA)</h4>
+          <p style="margin:0;">Over ~6 weeks, rats master 6 original flavor–place pairs (<strong>OPA</strong>, <em>Old Paired Associates</em>, wells 1–6), building a stable cortical schema. On Day 20, two wells are swapped for 2 new flavors (<strong>NPA</strong>, <em>New Paired Associates</em>, wells 7 &amp; 8) in just <strong>one session</strong>.</p>
+        </div>
+        <div class="metaphor-card hippo" style="border-color:rgba(214,39,40,0.35); background:#fffafa;">
+          <h4 style="color:#b91c1c;">Right · Novel Room (NM Control)</h4>
+          <p style="margin:0;">On Day 20, rats also enter a completely unfamiliar room with new landmarks and 6 brand-new flavor–place pairs (<strong>NM</strong>, <em>New Map</em>, wells A–F). Because there is no prior schema for this room, everything must be learned from scratch.</p>
+        </div>
+      </div>
+      <p>
+        <strong>The decisive 48-hour test:</strong> Under classic 1995 CLS theory, 48 hours is far too short for <em>any</em> new memory to move into the neocortex. To test that prediction, Tse et al. (2007) <strong>lesioned the hippocampus</strong> 48 hours after Day 20—wiping out the temporary "sticky notes" to see what had already been written into the neocortex. In 2011, they also measured prefrontal <strong>immediate early genes (IEGs)</strong> right after learning as a direct biological readout of cortical synaptic plasticity. Watch the 3-step animation below to see what happened in both rooms:
+      </p>
+
+      <div class="sketch-box">
+        <div class="widget-title">
+          <span>Animated Experiment: Tse et al. (2007, 2011)</span>
+          <div class="btn-group">
+            <button class="sketch-btn active-orange" id="tse-play-btn">▷ Play Animation</button>
+            <button class="sketch-btn" id="tse-reset-btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <div class="btn-group" id="tse-stage-btns">
+            <button class="sketch-btn active" data-stage="0">1. Build Schema (6 wks)</button>
+            <button class="sketch-btn" data-stage="1">2. Add New Flavors (Day 20)</button>
+            <button class="sketch-btn" data-stage="2">3. Memory Test After 48h</button>
+          </div>
+        </div>
+
+        <div class="chart-wrap">
+          <canvas id="tse-canvas" class="plot" height="368"></canvas>
+        </div>
+        <div class="readout-bar orange" id="tse-readout"></div><p class="integration-note">The animal paths and cortical activity meters are explanatory animations, not measured trajectories or quantitative gene-expression predictions.</p>
+      </div>
+      <div class="caption">
+        In a familiar arena (left, <strong>NPA</strong>), 2 new flavor–place pairs become hippocampal-independent within 48 hours and trigger intense cortical plasticity genes (IEGs). In a novel arena (right, <strong>NM</strong>), 6 new pairs fail to consolidate quickly and evoke weak cortical IEG activity.
+      </div>
+
+      <div class="story-bridge">
+        <strong>The Mystery for McClelland (2013):</strong> How could the neocortex assimilate 2 new associations in 48 hours without catastrophic interference—and show <em>more</em> synaptic plasticity for 2 consistent pairs than for 6 novel pairs? Let's step into the Interactive Model Lab and solve this detective story in four linked steps.
+      </div>
+
+      <div class="top-links" style="border-top:1px solid var(--border); border-bottom:none; padding-top:14px; margin-top:24px;">
+        <a href="#model" id="goto-model-btn" style="font-weight:600; font-size:14.5px;">Enter the Interactive Model Lab →</a>
+        <a href="https://stanford.edu/~jlmcc/papers/McClellandIP_JEPGRapidNeocorticalLearning.pdf" target="_blank" rel="noopener">Original Paper (PDF) ↗</a>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: INTERACTIVE MODEL LAB ==================== -->
+    <section id="model" class="view-section">
+      <div class="top-links">
+        <a href="#introduction" id="back-intro-btn">← Back to History &amp; Tse Animation</a>
+      </div>
+
+      <h1>Interactive Model Lab: Solving the Schema Paradox</h1>
+      <p class="subtitle">Four connected questions reproducing McClelland (2013), Simulations 1, 2, 2', and 3</p>
+
+      <!-- SECTION 1 -->
+      <h2 id="sec-1">1. Architecture: "Private Entryway" vs. "Shared Circuit"</h2>
+      <p>
+        Rather than inventing a brand-new brain model, McClelland tested the <em>exact same</em> 5-layer Rumelhart (1990) semantic network from 1995. Why does this network have <strong>both</strong> a <em>Representation layer</em> and a <em>Hidden layer</em>?
+      </p>
+      <p>
+        Rumelhart designed this split intentionally: an object's core identity (what a <em>canary</em> is) shouldn't depend on which question you ask about it. So the network first passes each item alone through an 8-unit <strong>Representation layer</strong> ("category drawers"), and only mixes in the <strong>Relation</strong> (<code>ISA</code>, <code>IS</code>, <code>CAN</code>, <code>HAS</code>) at the shared 15-unit <strong>Hidden layer</strong>.
+      </p>
+      <p>
+        Crucially, the <em>architecture</em> is separated from the start, but the <em>category drawers</em> (birds, fish, trees, flowers) are <strong>not hard-coded</strong>—they emerge over 1,000 epochs of training because similar animals share output attributes. Notice what this creates: every item gets a <strong>private entryway</strong> (<code>W_i2r</code>, not shared with other items) leading into a <strong>shared circuit</strong> (<code>W_r2h</code> and <code>W_h2o</code>).
+      </p>
+
+      <div class="sketch-box">
+        <div class="widget-title">
+          <span>Pre-trained Schema Probe (1,000 Epochs)</span>
+          <span style="font-size:12px; color:var(--muted);">Click any Item + Relation to inspect the live forward pass</span>
+        </div>
+
+        <div class="controls-row">
+          <div class="btn-group" id="probe-item-btns"></div>
+          <div class="btn-group" id="probe-rel-btns"></div>
+        </div>
+
+        <svg id="rumelhart-svg" viewBox="0 0 690 212" style="width:100%; display:block; margin: 4px 0 6px;"></svg>
+
+        <div style="font-size:12px; color:var(--muted); margin-top:4px;">Active output attributes (≥ 0.50 highlighted in blue):</div>
+        <div class="attr-grid" id="probe-attr-grid"></div>
+        <div class="readout-bar" id="probe-readout"></div>
+      </div>
+      <div class="caption">
+        Blue dashed frame: each item's private entryway (<code>W_i2r</code>). Green dashed frame: the shared knowledge circuit used by all items.
+      </div>
+
+      <details class="derivation">
+        <summary>Why is the output bias fixed at −2.0? (And what about localist inputs?)</summary>
+        <div class="deriv-body">
+          <strong>Fixed bias −2.0:</strong> Sets untrained outputs near σ(−2.0) ≈ 0.119, matching the sparse base rate of true attributes.<br/>
+          <strong>Private entryway in real brains:</strong> Real cortex doesn't use single "grandmother cells" per animal; instead, regions like olfactory cortex generate <em>sparse, nearly orthogonal population codes</em> for each flavor—mathematically playing the same low-overlap role as an item's private entryway.
+        </div>
+      </details>
+
+      <!-- SECTION 2 -->
+      <div class="story-bridge">
+        <strong>Detective Question 1 (Behavior):</strong> Without changing a single learning-rate parameter from 1995, can this old network rapidly learn a new <em>schema-consistent</em> animal without corrupting old memories?
+      </div>
+
+      <h2 id="sec-2" style="margin-top:16px;">2. Simulation 1: Trout into the Fish Drawer vs. Penguin Rewiring the Circuit</h2>
+      <p>
+        We plug in one fresh item unit and teach just two facts (<code>ISA</code> and <code>CAN</code>): a consistent <code>trout</code> (fish that swims) or <code>cardinal</code> (bird that flies), versus a partially inconsistent <code>penguin</code> (bird that swims). Try switching between <strong>Focused</strong> training (only the 2 new facts) and <strong>Interleaved</strong> training (mixed with all 32 old facts).
+      </p>
+
+      <div class="sketch-box">
+        <div class="widget-title">
+          <span>Simulation 1 Lab: Live Backpropagation &amp; Representation Space (Fig. 3)</span>
+          <button class="sketch-btn" id="s1-reset-btn">Reset defaults</button>
+        </div>
+
+        <div class="controls-row">
+          <div class="btn-group">
+            <button class="sketch-btn active" data-s1-item="trout">trout (consistent)</button>
+            <button class="sketch-btn" data-s1-item="cardinal">cardinal (consistent)</button>
+            <button class="sketch-btn" data-s1-item="penguin">penguin (inconsistent)</button>
+          </div>
+          <div class="btn-group">
+            <button class="sketch-btn active-orange" data-s1-mode="focused">Focused</button>
+            <button class="sketch-btn" data-s1-mode="interleaved">Interleaved</button>
+          </div>
+        </div>
+
+        <div class="timeline-bar">
+          <button class="sketch-btn play-btn" id="s1-play-btn" title="Play / Pause">▷</button>
+          <input type="range" id="s1-epoch-slider" min="0" max="40" step="1" value="20" />
+          <span class="epoch-badge" id="s1-epoch-label">Epoch 20 / 40</span>
+        </div>
+
+        <div class="slider-grid" style="grid-template-columns: 1fr;">
+          <div class="slider-item">
+            <div class="slider-label"><span>Learning rate (η)</span><strong id="s1-lr-val">0.10</strong></div>
+            <input type="range" id="s1-lr-slider" min="0.02" max="0.25" step="0.01" value="0.10" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="chart-wrap"><canvas id="s1-curve-canvas" class="plot" height="275"></canvas></div>
+          <div class="chart-wrap"><canvas id="s1-pca-canvas" class="plot" height="275"></canvas></div>
+        </div>
+        <div class="readout-bar" id="s1-readout"></div>
+      </div>
+
+      <div class="checkpoint">
+        <strong>Takeaway 1.</strong> <code>trout</code> and <code>cardinal</code> slide straight into the existing fish/bird drawer using their <em>private entryway</em>, leaving the shared circuit intact. <code>penguin</code> gets pulled between birds and fish, forcing the shared circuit to warp—so interleaved hippocampal replay is needed <em>specifically</em> for schema-inconsistent items.
+      </div>
+
+      <!-- SECTION 3 -->
+      <div class="story-bridge">
+        <strong>Detective Question 2 (Cortical Plasticity):</strong> The learning rate η is locked at 0.10 in every condition. So how does the network "know" to make huge synaptic changes when learning 2 consistent pairs (NPA), yet tiny changes when exposed to 6 novel inconsistent pairs (NM)—just like Tse et al.'s (2011) cortical IEG genes?
+      </div>
+
+      <h2 id="sec-3" style="margin-top:16px;">3. Simulation 2 &amp; 2': Play the Pixel-Art Box-Pushing Game!</h2>
+      <p>
+        The secret is <strong>error-signal coherence</strong>. Imagine the new item's entryway weights (<code>W_i2r</code>) as a heavy wooden crate that must be pushed into the right category drawer. Every training fact sends a worker to push the crate:
+      </p>
+
+      <!-- PIXEL-ART PLAYABLE SOKOBAN MINI-GAME -->
+      <p class="integration-note">The box-pushing game is an analogy for update coherence. Its tile distances and efficiency score are not neural-network measurements.</p>
+      <div class="pixel-box" id="soko-box">
+        <div class="pixel-header">
+          <span class="pixel-title">★ 8-BIT GRADIENT SOKOBAN: CO-OP vs. TUG-OF-WAR ★</span>
+          <div class="btn-group">
+            <button class="pixel-btn active-npa" id="px-mode-npa">Stage 1 · NPA (Co-op)</button>
+            <button class="pixel-btn" id="px-mode-nm">Stage 2 · NM (Rival)</button>
+          </div>
+        </div>
+
+        <canvas id="pixel-game-canvas" class="pixel-canvas" height="285" tabindex="0" title="Click and use WASD or Arrow Keys to walk and push!"></canvas>
+
+        <div class="soko-controls">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="dpad-wrap" aria-label="Directional Pad">
+              <div></div>
+              <button class="dpad-btn" id="dpad-up" title="Up (W / ↑)">▲</button>
+              <div></div>
+              <button class="dpad-btn" id="dpad-left" title="Left (A / ←)">◄</button>
+              <button class="dpad-btn" id="dpad-down" title="Down (S / ↓)">▼</button>
+              <button class="dpad-btn" id="dpad-right" title="Right (D / →)">►</button>
+            </div>
+            <div style="font-family:'Courier New',monospace; font-size:11px; color:#94b0c2; line-height:1.45;">
+              <div><strong style="color:#73eff7;">WASD / Arrows</strong> or D-Pad</div>
+              <div>Walk blue <strong>ISA</strong> worker into crate!</div>
+            </div>
+          </div>
+          <div class="btn-group">
+            <button class="pixel-btn push-can" id="px-push-can">CAN Partner Step</button>
+            <button class="pixel-btn push-isa" id="px-auto-btn">▷ Auto-Play</button>
+            <button class="pixel-btn" id="px-reset-btn">↺ Reset</button>
+            <button class="pixel-btn" id="px-sfx-btn">🔊 SFX</button>
+          </div>
+        </div>
+
+        <div class="pixel-hud">
+          <div class="pixel-stat">
+            <div class="lbl">Total Effort (SC)</div>
+            <div class="val" id="px-sc">0 tiles</div>
+          </div>
+          <div class="pixel-stat">
+            <div class="lbl">Net Progress (TC)</div>
+            <div class="val" id="px-tc">0 tiles</div>
+          </div>
+          <div class="pixel-stat">
+            <div class="lbl">Efficiency (EI = TC/SC)</div>
+            <div class="val good" id="px-ei">—</div>
+          </div>
+        </div>
+        <div class="pixel-note" id="px-note">
+          Stage 1 (NPA · Trout): Walk your blue ISA worker into the wooden crate to push it RIGHT into the glowing Fish Drawer. Your orange CAN partner will cheer and help boost it in the same direction!
+        </div>
+      </div>
+      <div class="caption">
+        In the real Rumelhart network (5 epochs), McClelland's Efficiency Index <strong>EI = TC / SC</strong> reaches <strong>0.94</strong> in NPA (94% of gradient work accumulates coherently) versus just <strong>0.16</strong> in NM (conflicting signals cancel out like a tug-of-war).
+      </div>
+
+      <p>
+        Below is the exact layer-by-layer weight change (Sum of Squared Differences) from our verified reproduction. Then switch the dropdown to <strong>Simulation 2'</strong> to see how McClelland answered a crucial peer critique:
+      </p>
+
+      <div class="sketch-box">
+        <div class="widget-title">
+          <span>Verified Layer-wise Weight Change (Figs. 6 &amp; 7)</span>
+          <select class="sketch-select" id="s2-view-select">
+            <option value="sim2">Simulation 2: OPA vs. NPA vs. NM (32 Seeds · Mean ± SD)</option>
+            <option value="sim2p">Simulation 2': Critique — NPA vs. NN vs. NU (32 Seeds · Mean ± SD)</option>
+            <option value="freeze">Freezing Test: Only 8 Entryway Weights Unfrozen (32 Seeds)</option>
+          </select>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="s2-bar-canvas" class="plot" height="260"></canvas>
+        </div>
+        <div class="readout-bar" id="s2-readout"></div><p class="integration-note">The freezing dots summarize counts supplied in the tutorial package; their positions do not identify individual seeds.</p>
+      </div>
+
+      <div class="story-bridge">
+        <strong>Detective Question 3 → 4 (The Catch with Backprop):</strong> In Simulation 2', a colleague (Dharshan Kumaran) pointed out that a real novel room is still structured, just unfamiliar. Testing a completely fresh network (<strong>NN</strong>) or fresh input/output weights (<strong>NU</strong>) still kept Representation changes tiny—<em>but exposed a biological flaw</em>: standard backpropagation still aggressively rewrote the <strong>Output layer</strong>! And real brains probably don't run global backpropagation. Can a simpler, biologically grounded local network protect prior knowledge instead?
+      </div>
+
+      <!-- SECTION 4 -->
+      <h2 id="sec-4" style="margin-top:16px;">4. Simulation 3: The Brain's "Shyness Switch" (Competitive Learning)</h2>
+      <p>
+        To show that prior-knowledge-dependent plasticity emerges even <em>without</em> backpropagation, McClelland (2013) built a 25 → 5 unsupervised <strong>competitive learning</strong> network. Every piece maps onto real cortical neuroscience:
+      </p>
+
+      <div class="bio-grid">
+        <div class="bio-card">
+          <div class="bio-tag">Architecture</div>
+          <div class="bio-title">Cortical Lateral Inhibition</div>
+          Excitatory neurons compete via inhibitory GABA interneurons so only the best-matching "winning" unit fires strongly (sparse coding).
+        </div>
+        <div class="bio-card green">
+          <div class="bio-tag">Learning Rule</div>
+          <div class="bio-title">Hebbian LTP / LTD &amp; Scaling</div>
+          Δw<sub>ij</sub> = ε·a<sub>i</sub>(a<sub>j</sub>/n − w<sub>ij</sub>) uses only local pre/post activity—no backprop! Co-active synapses strengthen (LTP), silent ones weaken (LTD), and total weight stays normalized.
+        </div>
+        <div class="bio-card orange">
+          <div class="bio-tag">Hedged Softmax (e<sup>C</sup>)</div>
+          <div class="bio-title">NMDA / Activation Threshold</div>
+          Unfamiliar inputs produce weak drive; the novelty hedge <em>e<sup>C</sup></em> keeps firing low—too weak to open NMDA plasticity gates—automatically throttling weight changes.
+        </div>
+        <div class="bio-card crimson">
+          <div class="bio-tag">Conscience Bias (b<sub>i</sub>)</div>
+          <div class="bio-title">Homeostatic / BCM Threshold</div>
+          Over-active units raise their firing threshold (negative bias) while silent units lower theirs, preventing one neuron from monopolizing every pattern.
+        </div>
+      </div>
+
+      <div class="eq-block">
+        a<sub>i</sub> = e<sup>γ·net<sub>i</sub></sup> / ( e<sup>C</sup> + Σ<sub>i'</sub> e<sup>γ·net<sub>i'</sub></sup> ), &nbsp;&nbsp;&nbsp; Δw<sub>i*j</sub> = ε · a<sub>i*</sub> · ( a<sub>j</sub> / n − w<sub>i*j</sub> )
+      </div>
+
+      <p class="integration-note">Exploratory sandbox: the default gain γ = 14 differs from the paper’s γ = 1.7. These live curves are not the original-parameter Figure 9 reproduction.</p>
+      <div class="sketch-box">
+        <div class="widget-title">
+          <span>Simulation 3 Sandbox: Live Receptive Fields (Rows → Columns Switch at Epoch 100)</span>
+          <button class="sketch-btn" id="s3-reset-btn">Reset defaults</button>
+        </div>
+
+        <div class="timeline-bar">
+          <button class="sketch-btn play-btn" id="s3-play-btn" title="Play / Pause">▷</button>
+          <input type="range" id="s3-epoch-slider" min="0" max="199" step="1" value="105" />
+          <span class="epoch-badge" id="s3-epoch-label">Epoch 105 / 199</span>
+        </div>
+
+        <div class="slider-grid">
+          <div class="slider-item">
+            <div class="slider-label"><span>Softmax gain (γ)</span><strong id="s3-gamma-val">14.0</strong></div>
+            <input type="range" id="s3-gamma-slider" min="1.7" max="20.0" step="0.1" value="14.0" />
+          </div>
+          <div class="slider-item">
+            <div class="slider-label"><span>Novelty hedge (C)</span><strong id="s3-c-val">4.0</strong></div>
+            <input type="range" id="s3-c-slider" min="0.5" max="6.0" step="0.1" value="4.0" />
+          </div>
+          <div class="slider-item">
+            <div class="slider-label"><span>Learning rate (ε)</span><strong id="s3-eps-val">0.10</strong></div>
+            <input type="range" id="s3-eps-slider" min="0.02" max="0.25" step="0.01" value="0.10" />
+          </div>
+        </div>
+
+        <div style="font-size:12px; color:var(--muted); margin-bottom:6px;">Receptive fields (5×5 incoming weights) of the 5 competitive units at the selected epoch:</div>
+        <div class="cl-heatmaps" id="s3-heatmaps"></div>
+        <div class="chart-wrap"><canvas id="s3-curve-canvas" class="plot" height="255"></canvas></div>
+        <div class="readout-bar orange" id="s3-readout"></div>
+      </div>
+
+      <details class="derivation">
+        <summary>Replication note on γ = 1.7 vs. scaled γ</summary>
+        <div class="deriv-body">
+          The printed paper states γ = 1.7, C = 4, ε = 0.1 with normalized weights (Σw<sub>ij</sub> = 1). With 5 active pixels, max net input is 1.0, so literal γ = 1.7 leaves e<sup>1.7</sup> ≪ e<sup>4</sup> (activation &lt; 0.09). Scaling γ = 14.0 illustrates acceleration and buffering in this exploratory sandbox; it is not a quantitative reproduction of Figure 9; drag γ down to 1.7 above to inspect the literal boundary.
+        </div>
+      </details>
+
+      <!-- SECTION 5 -->
+      <h2 id="sec-5">5. The Big Picture: Amending CLS Theory</h2>
+      <table class="clean-table">
+        <thead>
+          <tr>
+            <th>Question</th>
+            <th>Classic CLS (1995)</th>
+            <th>Amended CLS (McClelland, 2013)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>How fast does neocortex learn?</strong></td>
+            <td>Uniformly slow</td>
+            <td><strong>Prior-knowledge dependent</strong>: rapid when consistent, slow when inconsistent or novel</td>
+          </tr>
+          <tr>
+            <td><strong>When is hippocampal replay essential?</strong></td>
+            <td>Always, for every new memory</td>
+            <td>For <em>schema-inconsistent</em> exceptions (penguin) and building brand-new schemas</td>
+          </tr>
+          <tr>
+            <td><strong>How does cortex "know" when to change?</strong></td>
+            <td>Fixed small global learning rate</td>
+            <td><strong>Coherent gradients</strong> (EI ≈ 0.94 vs. 0.16) and <strong>familiarity-gated</strong> local firing (e<sup>C</sup>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- RIGHT SIDEBAR -->
+  <aside class="sidebar-right" id="right-toc">
+    <div class="toc-title">On this page</div>
+    <div id="toc-intro-links">
+      <a class="toc-link active" href="#intro-history">Sticky Notes vs. Encyclopedia</a>
+      <a class="toc-link" href="#intro-tse">Tse et al. Animation</a>
+    </div>
+    <div id="toc-model-links" style="display:none;">
+      <a class="toc-link active" href="#sec-1">1. Two-stage architecture</a>
+      <a class="toc-link" href="#sec-2">2. Sim 1: Trout vs. Penguin</a>
+      <a class="toc-link" href="#sec-3">3. Sim 2: Pixel Box-Pushing</a>
+      <a class="toc-link" href="#sec-4">4. Sim 3: Shyness Switch</a>
+      <a class="toc-link" href="#sec-5">5. Amended CLS theory</a>
+    </div>
+  </aside>
+</div>
+
+
+</body>
+</html>

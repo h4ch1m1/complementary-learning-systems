@@ -1,0 +1,52 @@
+{
+  "archive_sha256": "6f2118e9e57e996dcf83bcf4950539aed93f65db99488c306c32f4c69b93b87e",
+  "source_url": "https://web.stanford.edu/group/pdplab/resources.html",
+  "paper_doi": "10.1037/a0033812",
+  "files": [
+    {
+      "archive_member": "pdptool/bp/EightThings.pat",
+      "file": "EightThings.pat",
+      "sha256": "86a3e0a60385a767ffce7b66b1c5d4dc17ab71ac4b506d598b4a40cb8aa91421"
+    },
+    {
+      "archive_member": "pdptool/bp/AttribNames",
+      "file": "AttribNames",
+      "sha256": "40726805fa0c03111ee8f0b77c1aa9ae1d6c5b2097ca33a93ac4b0a873fd0eee"
+    },
+    {
+      "archive_member": "pdptool/bp/ItemNames",
+      "file": "ItemNames",
+      "sha256": "31b7e9c042af712feb2db9247e6dead74760a0abe190d231b43a7171c355621e"
+    },
+    {
+      "archive_member": "pdptool/bp/RelNames",
+      "file": "RelNames",
+      "sha256": "18499f846da13272eeefa55c14ad3a0dcce622643714332c59cc0479d9e11fba"
+    },
+    {
+      "archive_member": "pdptool/bp/semnet.net",
+      "file": "semnet.net",
+      "sha256": "d43761dfed2469850e53fdded237cf0e69099ebcd92c93283c3c017690d6af70"
+    },
+    {
+      "archive_member": "pdptool/bp/semnet.m",
+      "file": "semnet.m",
+      "sha256": "1c6057871477f897a4ee29ad6691336bd868262404ae2f45164c28cb1832bd6c"
+    },
+    {
+      "archive_member": "pdptool/bp_run.m",
+      "file": "bp_run.m",
+      "sha256": "b64d6f4857184ee7ddc16f56ab31979b875868621b4a4e71e3deb16ba634e8e0"
+    },
+    {
+      "archive_member": "pdptool/cl_run.m",
+      "file": "cl_run.m",
+      "sha256": "3fcae829c69d5fd2fdf161ec5f520785d038eafec8d1c25cf57fc91ae7d30dae"
+    },
+    {
+      "archive_member": "pdptool/cl_reset.m",
+      "file": "cl_reset.m",
+      "sha256": "a0255560a1e9a84c5769a68e40ba76288c9039e919cd77ad5aea9fde7dc2c961"
+    }
+  ]
+}

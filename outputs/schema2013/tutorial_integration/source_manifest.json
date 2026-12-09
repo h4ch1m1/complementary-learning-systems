@@ -1,0 +1,24 @@
+{
+  "source_archive": "mcclelland2013_tutorial_package.zip",
+  "archive_sha256": "9133aaeb82d1e57c7ba2f4637ed8e18d9ecc78b062a21c14840aa0f836ba5569",
+  "source_files_sha256": {
+    "README.md": "bc6cedaf801f3743b3438c87df144cda11fbed1931ccf47c479b548ca3a77019",
+    "schema2013/base_patterns.json": "8c1bdcf48622119b7c9bae4b6afe65eb031680fc340a6461899d5c1fc7c981fe",
+    "schema2013/build_pilot_web.py": "09c8e4e4e55dd00bf3dbeb4c24d333ddc587a56dd2a7e7b70a84766467968104",
+    "schema2013/mcclelland2013_tutorial.ipynb": "31c113f61b314cfa14f834fc229a30fe021494f1990aebcbefefa00d72966b7a",
+    "schema2013/mcclelland2013_web_data.json": "64f75f4837d0ca42bc0531a57de0f1d3655512c2c6b4ce6223e74887a8ebc167",
+    "website/schema_consistent_learning.html": "6c777424f30c8a55e8a9b317340c77e728aa1b3f1cf2ec489d7e5452a30e236d"
+  },
+  "integrated_files_sha256": {
+    "website/schema_consistent_learning.html": "7843787dde2a4956c2a27648545e68882b159aceef71b9f9062a4eedd46ecc7c",
+    "website/schema_tutorial.css": "311b11b8ed1c42a00821c0077020b2dd6d876d861c99b5e87ef39d83a13c19d3",
+    "website/schema_tutorial.js": "b27de4d89241b5254f2ac073d39e4dd262011e33db78254b3a07d61fc5681068",
+    "website/schema_tutorial_data.js": "14f8359c768af2ada13abf4cb5291934797764b336f8d0f8282b4468de01fd01",
+    "website/paper_navigation.js": "be960ff9a129e41d2b30a4e646cfc291233cd0c8fea6d03c1d1c62a3a8224c6a",
+    "notebooks/schema2013/build_pilot_web.py": "cfb79176b6a21dff5202224fbf567edcc9b1148d869f20d37608bfc7a2ec9d1b",
+    "notebooks/schema2013/test_tutorial_integration.cjs": "5effa59ffa070c0ca4290b27d7a2d87d157fed4121a3bb1d32709f8a1634488d"
+  },
+  "unchanged_notebook_and_json": true,
+  "browser_data_matches_supplied_json": true,
+  "scientific_validation": "Integration only; supplied tutorial data is a separate run from full_v2. Notebook was not re-executed."
+}

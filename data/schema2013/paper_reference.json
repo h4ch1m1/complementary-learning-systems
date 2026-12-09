@@ -1,0 +1,57 @@
+{
+  "doi": "10.1037/a0033812",
+  "source_url": "https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf",
+  "figure_values": "Approximate manual visual readings of the embedded raster figures; NOT author raw data. Used for post-run comparison only, never fitting, seed selection, or acceptance tests.",
+  "figure3": {
+    "pdf_page": 8,
+    "epochs": [0, 5, 10, 20, 40, 60, 80, 100],
+    "reading_uncertainty_new": 0.01,
+    "reading_uncertainty_old": 0.005,
+    "focused_new_consistent": [0.49, 0.275, 0.20, 0.15, 0.118, 0.103, 0.095, 0.090],
+    "focused_new_penguin": [0.49, 0.46, 0.417, 0.313, 0.207, 0.158, 0.127, 0.108],
+    "focused_old_consistent": [0.071, 0.070, 0.075, 0.083, 0.092, 0.097, 0.100, 0.102],
+    "focused_old_penguin": [0.071, 0.091, 0.108, 0.145, 0.192, 0.223, 0.243, 0.260],
+    "interleaved_new_consistent": [0.49, 0.315, 0.263, 0.211, 0.177, 0.157, 0.142, 0.131],
+    "interleaved_new_penguin": [0.49, 0.469, 0.441, 0.390, 0.342, 0.321, 0.295, 0.274],
+    "interleaved_old_consistent": [0.071, 0.069, 0.070, 0.069, 0.066, 0.063, 0.061, 0.060],
+    "interleaved_old_penguin": [0.071, 0.082, 0.091, 0.099, 0.096, 0.091, 0.087, 0.083]
+  },
+  "figure6": {
+    "pdf_page": 12,
+    "reading_uncertainty": 0.00003,
+    "layers": ["representation", "hidden", "output"],
+    "OPA": [0.000003, 0.000010, 0.000035],
+    "NPA": [0.002400, 0.000315, 0.000180],
+    "NM": [0.000870, 0.000370, 0.000365]
+  },
+  "figure7": {
+    "pdf_page": 14,
+    "reading_uncertainty": 0.00004,
+    "layers": ["representation", "hidden", "output"],
+    "NPA": [0.002400, 0.000390, 0.000170],
+    "NN": [0.000005, 0.000155, 0.000885],
+    "NU": [0.000110, 0.000155, 0.001295]
+  },
+  "figure9": {
+    "pdf_page": 17,
+    "reading_uncertainty_weight_change": 0.04,
+    "reading_uncertainty_activation": 0.03,
+    "epochs": [0, 20, 40, 50, 60, 65, 70, 80, 90, 100, 101, 110, 120, 125, 130, 140, 150, 160, 180, 200],
+    "weight_change_l1": [0.06, 0.09, 0.17, 0.31, 0.64, 0.82, 0.65, 0.24, 0.09, 0.025, 0.27, 0.40, 0.80, 1.20, 1.43, 0.68, 0.22, 0.07, 0.005, 0.001],
+    "row_probe": [0.02, 0.03, 0.09, 0.17, 0.40, 0.67, 0.88, 0.97, 0.985, 0.988, 0.988, 0.977, 0.94, 0.87, 0.70, 0.22, 0.10, 0.075, 0.065, 0.065],
+    "column_probe": [0.02, 0.025, 0.04, 0.055, 0.06, 0.06, 0.06, 0.065, 0.065, 0.065, 0.065, 0.10, 0.25, 0.43, 0.73, 0.95, 0.98, 0.985, 0.988, 0.988],
+    "epoch_zero_note": "The first nonzero paper weight-change point represents an initial training epoch. Exclude epoch 0 from weight-change RMSE: our epoch 0 is explicitly pretraining with no update."
+  },
+  "text_values": {
+    "npa_error_before": 0.81,
+    "npa_error_after": 0.47,
+    "nm_error_before": 0.862,
+    "nm_error_after": 0.825,
+    "opa_error_before": 0.17,
+    "opa_error_after": 0.15,
+    "npa_old_error_before": 0.20,
+    "npa_old_error_after": 0.17,
+    "npa_ei_incoming_representation": 0.93,
+    "nm_ei_incoming_representation": 0.27
+  }
+}

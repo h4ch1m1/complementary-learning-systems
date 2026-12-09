@@ -1,0 +1,15 @@
+{
+  "paper_pdf_sha256": "6bef40e23252c1127155616ba76185f73ef03f1e6655dc97f9a0755601f1c9f8",
+  "paper_url": "https://web.stanford.edu/~jlmcc/papers/McClellandOF_JEPGRapidNeocorticalLearning.pdf",
+  "analysis_source_sha256": {
+    "notebooks\\schema2013\\analyze.py": "37b6367b11d3172a06e3ba7b53d6409f930e33545d7481759ae6d92da2ffdb77",
+    "data\\schema2013\\paper_reference.json": "f3b06ea3e35276dea9cf70259447592a729ce88b783abb206e41688807a0c2d7",
+    "data\\schema2013\\reference_figures\\figure2.png": "d2929f1955789d0600a2b5d52936b6325152de2bfce0c43745b215445b9869ab",
+    "data\\schema2013\\reference_figures\\figure3.png": "aca4a1a994ac6fa7c310e086601612b84faae68fa260ca02cc180c9849986ac6",
+    "data\\schema2013\\reference_figures\\figure6.png": "8a1dd527363ecb5bf6983990904b113b87c6c152a5e74577b22070f74b00e644",
+    "data\\schema2013\\reference_figures\\figure7.png": "499e180b62215b10926731977cf569fe51014d23ae12cce07acb45e9a7b68f50",
+    "data\\schema2013\\reference_figures\\figure9.png": "2202622caac70af1e6d275635bae1a4fe1dbf1edb73869b29ef77b02339a102c"
+  },
+  "reference_points": "manual approximate visual readings, not author raw data",
+  "analysis_status": "complete"
+}

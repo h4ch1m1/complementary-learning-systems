@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-12-06T20:32:04.795467+00:00",
+  "seed_list": [
+    0
+  ],
+  "representative_seed": 0,
+  "workers": 1,
+  "source_sha256": {
+    "notebooks\\schema2013\\run_all.py": "dee9ccf78687647263f8221309b63a7731b9e9f44d55f23c2fe6ea944bc1a409",
+    "notebooks\\schema2013\\model.py": "3843085ff42cb14a898f17f0597500f25361474ee432f050526b181ca5434c82",
+    "notebooks\\schema2013\\materials.py": "56a402fc955dec154d41b166b777fe47d936300a0aa78d5c64cef9654392044a",
+    "notebooks\\schema2013\\experiments.py": "452b38f28d38d2c774629e10f1259a1ea07492dd1e49a8fc654b6ac650180c4a",
+    "data\\schema2013\\base_patterns.json": "325973df7b2be64b970fd88ac45eb1a71f356847982de7af28a91ea41a00acd4"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git_head": "a6242e271a177a89a3d141c0e6b01b961a90cbd1",
+  "settings": {
+    "pretraining_epochs": 1000,
+    "learning_rate": 0.1,
+    "weight_range": [
+      -0.45,
+      0.45
+    ],
+    "output_bias": -2.0,
+    "output_bias_trainable": false,
+    "momentum": 0.0,
+    "weight_decay": 0.0,
+    "targets": [
+      0,
+      1
+    ],
+    "new_names_masked": true,
+    "representation_units": 8,
+    "hidden_units": 15,
+    "output_units": 36,
+    "sim1_epochs": 100,
+    "sim2_epochs": 5,
+    "sim2_repeats": 4,
+    "competitive_gamma": 1.7,
+    "competitive_C": 4.0,
+    "competitive_lr": 0.1,
+    "competitive_epochs": 200
+  },
+  "status": "complete",
+  "elapsed_seconds": 2.5674543999921298,
+  "completed_utc": "2026-12-06T20:32:07.597900+00:00"
+}

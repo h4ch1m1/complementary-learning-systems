@@ -1,0 +1,12 @@
+# These artifacts are audited by raw-byte SHA-256; preserve their exact bytes.
+notebooks/schema2013/** -text
+data/schema2013/** -text
+outputs/schema2013/** -text
+website/schema* -text
+website/paper_navigation.js -text
+website/book_theme.css -text
+website/semantic_memory.css -text
+website/rogers_explorers.css -text
+website/temporal_context.css -text
+website/sketch_controls.js -text
+website/sketch_controls.css -text

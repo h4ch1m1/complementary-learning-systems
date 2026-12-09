@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "array_or_statistic_comparisons": 438,
+  "raw_hashes_verified": 129,
+  "display_tolerance": {
+    "curves_and_activations": 5.01e-05,
+    "competitive_weights": 0.000501
+  },
+  "seed0_predictions_recomputed_epochs": [
+    0,
+    20,
+    100
+  ]
+}

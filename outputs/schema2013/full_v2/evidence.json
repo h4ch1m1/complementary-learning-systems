@@ -1,0 +1,217 @@
+{
+  "n_independent_pretraining_seeds": 32,
+  "direction_counts": {
+    "consistent_learns_faster_at_epoch20": 32,
+    "consistent_less_interference_at_epoch100": 32,
+    "interleaving_reduces_penguin_interference": 32,
+    "NPA_representation_change_exceeds_NM": 24,
+    "NPA_EI_exceeds_NM": 32,
+    "NPA_item_only_EI_exceeds_NM": 32
+  },
+  "frozen": {
+    "trout": {
+      "correct_by20": 18,
+      "sustained_from_by20_through_100": 18,
+      "ever_correct_within_100": 32,
+      "correct_by100": 32,
+      "relapse_after_first_correct_cases": []
+    },
+    "cardinal": {
+      "correct_by20": 12,
+      "sustained_from_by20_through_100": 12,
+      "ever_correct_within_100": 31,
+      "correct_by100": 31,
+      "relapse_after_first_correct_cases": []
+    },
+    "penguin": {
+      "correct_by20": 0,
+      "sustained_from_by20_through_100": 0,
+      "ever_correct_within_100": 3,
+      "correct_by100": 2,
+      "relapse_after_first_correct_cases": [
+        {
+          "seed": 5,
+          "first_correct_epoch": 55,
+          "sustained_correct_through_100_epoch": null
+        }
+      ]
+    },
+    "xyzzx": {
+      "correct_by20": 0,
+      "sustained_from_by20_through_100": 0,
+      "ever_correct_within_100": 0,
+      "correct_by100": 0,
+      "relapse_after_first_correct_cases": []
+    },
+    "yzxxy": {
+      "correct_by20": 0,
+      "sustained_from_by20_through_100": 0,
+      "ever_correct_within_100": 0,
+      "correct_by100": 0,
+      "relapse_after_first_correct_cases": []
+    },
+    "zxyyz": {
+      "correct_by20": 0,
+      "sustained_from_by20_through_100": 0,
+      "ever_correct_within_100": 1,
+      "correct_by100": 1,
+      "relapse_after_first_correct_cases": [
+        {
+          "seed": 31,
+          "first_correct_epoch": 14,
+          "sustained_correct_through_100_epoch": 26
+        }
+      ]
+    }
+  },
+  "competitive": {
+    "normalized_start": {
+      "max_observed_epoch_l1": 0.022499506906198917,
+      "mean_curve_peak_l1": 0.022322640847224635,
+      "mean_curve_peak_epoch": 183,
+      "row_activation_epoch100": {
+        "mean": 0.0335056618757046,
+        "sd": 0.0036664398522671658,
+        "min": 0.027159202733822975,
+        "max": 0.040726621162268606,
+        "seed0": 0.03431859144834955,
+        "n": 32
+      },
+      "column_activation_epoch200": {
+        "mean": 0.032915649572186706,
+        "sd": 0.0034101705426734246,
+        "min": 0.02614943604713004,
+        "max": 0.037910892928674826,
+        "seed0": 0.03437494515163798,
+        "n": 32
+      },
+      "row_max_epoch100": {
+        "mean": 0.037546289060474,
+        "sd": 0.0018992450559155705,
+        "min": 0.03435972089273758,
+        "max": 0.04211429330864628,
+        "seed0": 0.040924992643380564,
+        "n": 32
+      },
+      "column_max_epoch200": {
+        "mean": 0.03607554196894017,
+        "sd": 0.0016482091651266876,
+        "min": 0.03092026041732766,
+        "max": 0.03813699656260202,
+        "seed0": 0.036666013347776825,
+        "n": 32
+      }
+    },
+    "normalized_end": {
+      "max_observed_epoch_l1": 0.019314363004617776,
+      "mean_curve_peak_l1": 0.019194615133443206,
+      "mean_curve_peak_epoch": 81,
+      "row_activation_epoch100": {
+        "mean": 0.03209502062816691,
+        "sd": 0.003094620129260565,
+        "min": 0.02692695613528924,
+        "max": 0.03873401966507455,
+        "seed0": 0.03168797042752942,
+        "n": 32
+      },
+      "column_activation_epoch200": {
+        "mean": 0.031176873878445942,
+        "sd": 0.003320169108555177,
+        "min": 0.02567463898678746,
+        "max": 0.0363208067823047,
+        "seed0": 0.0326909381265947,
+        "n": 32
+      },
+      "row_max_epoch100": {
+        "mean": 0.03567658765078313,
+        "sd": 0.0018776733372981584,
+        "min": 0.03262569335098738,
+        "max": 0.040066096049608625,
+        "seed0": 0.0390540761052308,
+        "n": 32
+      },
+      "column_max_epoch200": {
+        "mean": 0.03440104138537686,
+        "sd": 0.0017656222228017995,
+        "min": 0.028342269747099417,
+        "max": 0.0364483907782579,
+        "seed0": 0.034996472075873544,
+        "n": 32
+      }
+    },
+    "pdptool_start": {
+      "max_observed_epoch_l1": 1.5006951519441538,
+      "mean_curve_peak_l1": 1.4950984044881679,
+      "mean_curve_peak_epoch": 127,
+      "row_activation_epoch100": {
+        "mean": 0.9872149173179543,
+        "sd": 0.0011000191337746646,
+        "min": 0.9831922423555711,
+        "max": 0.987907936708138,
+        "seed0": 0.9876448660675222,
+        "n": 32
+      },
+      "column_activation_epoch200": {
+        "mean": 0.9881948339542727,
+        "sd": 1.8130226507365488e-06,
+        "min": 0.9881857187497228,
+        "max": 0.9881956112308562,
+        "seed0": 0.9881951953828537,
+        "n": 32
+      },
+      "row_max_epoch100": {
+        "mean": 0.9881460647358122,
+        "sd": 0.0006904486323369088,
+        "min": 0.9876659576773985,
+        "max": 0.9896758386488369,
+        "seed0": 0.9879438927371091,
+        "n": 32
+      },
+      "column_max_epoch200": {
+        "mean": 0.9881954861954355,
+        "sd": 1.4073451861958345e-07,
+        "min": 0.9881950274592637,
+        "max": 0.9881957052261878,
+        "seed0": 0.9881956884687356,
+        "n": 32
+      }
+    },
+    "pdptool_end": {
+      "max_observed_epoch_l1": 1.4356104331665522,
+      "mean_curve_peak_l1": 1.4212168722983105,
+      "mean_curve_peak_epoch": 131,
+      "row_activation_epoch100": {
+        "mean": 0.9855759323540653,
+        "sd": 0.002634725444824661,
+        "min": 0.9762969416212971,
+        "max": 0.9875360469161035,
+        "seed0": 0.9868045456898588,
+        "n": 32
+      },
+      "column_activation_epoch200": {
+        "mean": 0.9881847184995258,
+        "sd": 4.0391879093150966e-06,
+        "min": 0.9881682318599173,
+        "max": 0.9881871705242248,
+        "seed0": 0.9881862435162755,
+        "n": 32
+      },
+      "row_max_epoch100": {
+        "mean": 0.9874361960616367,
+        "sd": 0.0005273508399228433,
+        "min": 0.9868397416200345,
+        "max": 0.9888645944323141,
+        "seed0": 0.9876281379972611,
+        "n": 32
+      },
+      "column_max_epoch200": {
+        "mean": 0.9883022740901561,
+        "sd": 0.00045499080276069934,
+        "min": 0.9881831675444304,
+        "max": 0.9900394165861348,
+        "seed0": 0.9881875050859803,
+        "n": 32
+      }
+    }
+  }
+}

@@ -39,3 +39,10 @@ node_modules/
 /outputs/integration_review/
 /outputs/improvements/
 /outputs/report_index.html
+
+# Local packaging and browser previews for the schema-learning chapter.
+/notebooks/schema2013.zip
+/Howard_Kahana_2002_Temporal_Context.pdf
+/outputs/schema2013/**/preview/
+/outputs/schema2013/tutorial_integration/*.png
+!/notebooks/schema2013/build_pilot_web.py

@@ -1,0 +1,15 @@
+{
+  "baseline_dir": "outputs/schema2013/full",
+  "revised_dir": "outputs/schema2013/full_v2",
+  "seeds_compared": 32,
+  "json_scalars_compared": 604384,
+  "json_scalars_bit_identical": 604384,
+  "max_abs_json_diff": 0.0,
+  "added_json_keys": [
+    "sustained_correct_through_100_epoch"
+  ],
+  "npz_arrays_compared": 510,
+  "npz_arrays_bit_identical": 510,
+  "max_abs_npz_diff": 0.0,
+  "status": "pass"
+}

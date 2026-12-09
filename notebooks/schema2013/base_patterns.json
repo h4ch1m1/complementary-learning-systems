@@ -1,0 +1,375 @@
+{
+  "attributes": [
+    "living_thing",
+    "plant",
+    "animal",
+    "tree",
+    "flower",
+    "bird",
+    "fish",
+    "pine",
+    "oak",
+    "rose",
+    "daisy",
+    "robin",
+    "canary",
+    "sunfish",
+    "salmon",
+    "pretty",
+    "big",
+    "living",
+    "green",
+    "red",
+    "yellow",
+    "grow",
+    "move",
+    "swim",
+    "fly",
+    "sing",
+    "bark",
+    "branches",
+    "petals",
+    "wings",
+    "feathers",
+    "scales",
+    "gills",
+    "leaves",
+    "roots",
+    "skin"
+  ],
+  "items": [
+    "pine",
+    "oak",
+    "rose",
+    "daisy",
+    "robin",
+    "canary",
+    "sunfish",
+    "salmon"
+  ],
+  "relations": [
+    "isa",
+    "is",
+    "can",
+    "has"
+  ],
+  "examples": [
+    {
+      "name": "pine_isa",
+      "item": "pine",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "plant",
+        "tree",
+        "pine"
+      ]
+    },
+    {
+      "name": "pine_is",
+      "item": "pine",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "big",
+        "green"
+      ]
+    },
+    {
+      "name": "pine_can",
+      "item": "pine",
+      "relation": "can",
+      "positive_attributes": [
+        "grow"
+      ]
+    },
+    {
+      "name": "pine_has",
+      "item": "pine",
+      "relation": "has",
+      "positive_attributes": [
+        "roots",
+        "bark",
+        "branches"
+      ]
+    },
+    {
+      "name": "oak_isa",
+      "item": "oak",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "plant",
+        "tree",
+        "oak"
+      ]
+    },
+    {
+      "name": "oak_is",
+      "item": "oak",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "big"
+      ]
+    },
+    {
+      "name": "oak_can",
+      "item": "oak",
+      "relation": "can",
+      "positive_attributes": [
+        "grow"
+      ]
+    },
+    {
+      "name": "oak_has",
+      "item": "oak",
+      "relation": "has",
+      "positive_attributes": [
+        "roots",
+        "bark",
+        "branches",
+        "leaves"
+      ]
+    },
+    {
+      "name": "rose_isa",
+      "item": "rose",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "plant",
+        "flower",
+        "rose"
+      ]
+    },
+    {
+      "name": "rose_is",
+      "item": "rose",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "pretty",
+        "red"
+      ]
+    },
+    {
+      "name": "rose_can",
+      "item": "rose",
+      "relation": "can",
+      "positive_attributes": [
+        "grow"
+      ]
+    },
+    {
+      "name": "rose_has",
+      "item": "rose",
+      "relation": "has",
+      "positive_attributes": [
+        "roots",
+        "petals",
+        "leaves"
+      ]
+    },
+    {
+      "name": "daisy_isa",
+      "item": "daisy",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "plant",
+        "flower",
+        "daisy"
+      ]
+    },
+    {
+      "name": "daisy_is",
+      "item": "daisy",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "pretty",
+        "yellow"
+      ]
+    },
+    {
+      "name": "daisy_can",
+      "item": "daisy",
+      "relation": "can",
+      "positive_attributes": [
+        "grow"
+      ]
+    },
+    {
+      "name": "daisy_has",
+      "item": "daisy",
+      "relation": "has",
+      "positive_attributes": [
+        "roots",
+        "petals",
+        "leaves"
+      ]
+    },
+    {
+      "name": "robin_isa",
+      "item": "robin",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "animal",
+        "bird",
+        "robin"
+      ]
+    },
+    {
+      "name": "robin_is",
+      "item": "robin",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "red"
+      ]
+    },
+    {
+      "name": "robin_can",
+      "item": "robin",
+      "relation": "can",
+      "positive_attributes": [
+        "grow",
+        "move",
+        "fly"
+      ]
+    },
+    {
+      "name": "robin_has",
+      "item": "robin",
+      "relation": "has",
+      "positive_attributes": [
+        "skin",
+        "wings",
+        "feathers"
+      ]
+    },
+    {
+      "name": "canary_isa",
+      "item": "canary",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "animal",
+        "bird",
+        "canary"
+      ]
+    },
+    {
+      "name": "canary_is",
+      "item": "canary",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "yellow"
+      ]
+    },
+    {
+      "name": "canary_can",
+      "item": "canary",
+      "relation": "can",
+      "positive_attributes": [
+        "grow",
+        "move",
+        "fly",
+        "sing"
+      ]
+    },
+    {
+      "name": "canary_has",
+      "item": "canary",
+      "relation": "has",
+      "positive_attributes": [
+        "skin",
+        "wings",
+        "feathers"
+      ]
+    },
+    {
+      "name": "sunfish_isa",
+      "item": "sunfish",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "animal",
+        "fish",
+        "sunfish"
+      ]
+    },
+    {
+      "name": "sunfish_is",
+      "item": "sunfish",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "yellow"
+      ]
+    },
+    {
+      "name": "sunfish_can",
+      "item": "sunfish",
+      "relation": "can",
+      "positive_attributes": [
+        "grow",
+        "move",
+        "swim"
+      ]
+    },
+    {
+      "name": "sunfish_has",
+      "item": "sunfish",
+      "relation": "has",
+      "positive_attributes": [
+        "skin",
+        "scales",
+        "gills"
+      ]
+    },
+    {
+      "name": "salmon_isa",
+      "item": "salmon",
+      "relation": "isa",
+      "positive_attributes": [
+        "living_thing",
+        "animal",
+        "fish",
+        "salmon"
+      ]
+    },
+    {
+      "name": "salmon_is",
+      "item": "salmon",
+      "relation": "is",
+      "positive_attributes": [
+        "living",
+        "red"
+      ]
+    },
+    {
+      "name": "salmon_can",
+      "item": "salmon",
+      "relation": "can",
+      "positive_attributes": [
+        "grow",
+        "move",
+        "swim"
+      ]
+    },
+    {
+      "name": "salmon_has",
+      "item": "salmon",
+      "relation": "has",
+      "positive_attributes": [
+        "skin",
+        "scales",
+        "gills"
+      ]
+    }
+  ]
+}

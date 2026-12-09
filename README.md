@@ -20,6 +20,12 @@ Howard and Kahana (2002) explain why free recall begins near the end of a list a
 
 [Read the interactive article](https://h4ch1m1.github.io/complementary-learning-systems/website/temporal_context.html) · [Paper](https://doi.org/10.1006/jmps.2001.1388) · [Open in Colab](https://colab.research.google.com/github/h4ch1m1/complementary-learning-systems/blob/main/notebooks/tcm2002/tutorial.ipynb)
 
+## Rapid learning of schema-consistent information
+
+McClelland (2013) examines how prior knowledge supports rapid learning of new associations. The interactive tutorial includes the flavor–place experiment, a semantic-network explorer, an update-coherence game, and a competitive-learning sandbox. The supplied tutorial and the earlier 32-seed reconstruction retain separate data and reports; exploratory settings and unresolved reproduction differences are labeled.
+
+[Read the interactive article](https://h4ch1m1.github.io/complementary-learning-systems/website/schema_consistent_learning.html) · [Tutorial notebook](notebooks/schema2013/mcclelland2013_tutorial.ipynb) · [Reproduction code and instructions](notebooks/schema2013/README.md) · [Comparison report](https://h4ch1m1.github.io/complementary-learning-systems/outputs/schema2013/full_v2/comparison.html) · [Paper](https://doi.org/10.1037/a0033812)
+
 ## Validated improvements
 
 The [semantic notebook](notebooks/cls1995/semantic/semantic_knowledge.ipynb) retains the 500-epoch reference and adds an explicit readout-refinement extension: it learns missed binary training facts while preserving the learned concept representations. This changes the training protocol and does not repair the original epoch-200 timing mismatch.

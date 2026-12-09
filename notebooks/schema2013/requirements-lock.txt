@@ -1,0 +1,4 @@
+# Direct dependencies for the original full run and visualization environment.
+# full_v2 TRAINING used NumPy 2.5.3; see its run_manifest.json (not this file).
+numpy==2.5.4
+matplotlib==3.11.2
