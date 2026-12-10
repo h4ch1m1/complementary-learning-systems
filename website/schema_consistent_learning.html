@@ -29,10 +29,7 @@
       <div class="tutorial-resources" aria-label="Tutorial resources">
         <a href="../notebooks/schema2013/mcclelland2013_tutorial.ipynb" download>Download tutorial notebook ↓</a>
         <a href="../notebooks/schema2013/mcclelland2013_web_data.json" download>Tutorial data ↓</a>
-        <a href="../outputs/schema2013/full_v2/comparison.html">Earlier reproduction report</a>
-        <a href="schema_reproduction.html#introduction">Earlier result explorer</a>
       </div>
-      <p class="integration-note">This chapter uses the supplied tutorial package and its own data. Its browser simulations are interactive demonstrations; the earlier reproduction report is a separate run.</p>
       <h2 id="intro-history" style="margin-top:18px;">The 1995 Idea: Sticky Notes vs. an Encyclopedia</h2>
       <p>
         In 1995, McClelland, McNaughton &amp; O'Reilly proposed <em>Complementary Learning Systems (CLS)</em> theory to explain why the mammalian brain splits memory across two very different structures:
@@ -94,7 +91,7 @@
         <div class="chart-wrap">
           <canvas id="tse-canvas" class="plot" height="368"></canvas>
         </div>
-        <div class="readout-bar orange" id="tse-readout"></div><p class="integration-note">The animal paths and cortical activity meters are explanatory animations, not measured trajectories or quantitative gene-expression predictions.</p>
+        <div class="readout-bar orange" id="tse-readout"></div>
       </div>
       <div class="caption">
         In a familiar arena (left, <strong>NPA</strong>), 2 new flavor–place pairs become hippocampal-independent within 48 hours and trigger intense cortical plasticity genes (IEGs). In a novel arena (right, <strong>NM</strong>), 6 new pairs fail to consolidate quickly and evoke weak cortical IEG activity.
@@ -223,7 +220,6 @@
       </p>
 
       <!-- PIXEL-ART PLAYABLE SOKOBAN MINI-GAME -->
-      <p class="integration-note">The box-pushing game is an analogy for update coherence. Its tile distances and efficiency score are not neural-network measurements.</p>
       <div class="pixel-box" id="soko-box">
         <div class="pixel-header">
           <span class="pixel-title">★ 8-BIT GRADIENT SOKOBAN: CO-OP vs. TUG-OF-WAR ★</span>
@@ -277,7 +273,7 @@
         </div>
       </div>
       <div class="caption">
-        In the real Rumelhart network (5 epochs), McClelland's Efficiency Index <strong>EI = TC / SC</strong> reaches <strong>0.94</strong> in NPA (94% of gradient work accumulates coherently) versus just <strong>0.16</strong> in NM (conflicting signals cancel out like a tug-of-war).
+        In the real Rumelhart network (5 epochs), McClelland's Efficiency Index <strong>EI = TC / SC</strong> reaches <strong>0.89 ± 0.05</strong> in NPA (89% of gradient work accumulates coherently across 32 seeds) versus <strong>0.31 ± 0.07</strong> in NM (conflicting signals cancel out like a tug-of-war).
       </div>
 
       <p>
@@ -296,7 +292,7 @@
         <div class="chart-wrap">
           <canvas id="s2-bar-canvas" class="plot" height="260"></canvas>
         </div>
-        <div class="readout-bar" id="s2-readout"></div><p class="integration-note">The freezing dots summarize counts supplied in the tutorial package; their positions do not identify individual seeds.</p>
+        <div class="readout-bar" id="s2-readout"></div>
       </div>
 
       <div class="story-bridge">
@@ -318,7 +314,7 @@
         <div class="bio-card green">
           <div class="bio-tag">Learning Rule</div>
           <div class="bio-title">Hebbian LTP / LTD &amp; Scaling</div>
-          Δw<sub>ij</sub> = ε·a<sub>i</sub>(a<sub>j</sub>/n − w<sub>ij</sub>) uses only local pre/post activity—no backprop! Co-active synapses strengthen (LTP), silent ones weaken (LTD), and total weight stays normalized.
+          The PDPTool-style target rule Δw<sub>ij</sub> = ε·a<sub>i</sub>(a<sub>j</sub> − w<sub>ij</sub>) uses only local pre/post activity—no backprop! Active inputs strengthen their connections and silent inputs weaken them. The weight sum is not constrained to 1.
         </div>
         <div class="bio-card orange">
           <div class="bio-tag">Hedged Softmax (e<sup>C</sup>)</div>
@@ -333,10 +329,9 @@
       </div>
 
       <div class="eq-block">
-        a<sub>i</sub> = e<sup>γ·net<sub>i</sub></sup> / ( e<sup>C</sup> + Σ<sub>i'</sub> e<sup>γ·net<sub>i'</sub></sup> ), &nbsp;&nbsp;&nbsp; Δw<sub>i*j</sub> = ε · a<sub>i*</sub> · ( a<sub>j</sub> / n − w<sub>i*j</sub> )
+        a<sub>i</sub> = e<sup>γ·net<sub>i</sub></sup> / ( e<sup>C</sup> + Σ<sub>i'</sub> e<sup>γ·net<sub>i'</sub></sup> ), &nbsp;&nbsp;&nbsp; Δw<sub>i*j</sub> = ε · a<sub>i*</sub> · ( a<sub>j</sub> − w<sub>i*j</sub> )
       </div>
 
-      <p class="integration-note">Exploratory sandbox: the default gain γ = 14 differs from the paper’s γ = 1.7. These live curves are not the original-parameter Figure 9 reproduction.</p>
       <div class="sketch-box">
         <div class="widget-title">
           <span>Simulation 3 Sandbox: Live Receptive Fields (Rows → Columns Switch at Epoch 100)</span>
@@ -351,8 +346,8 @@
 
         <div class="slider-grid">
           <div class="slider-item">
-            <div class="slider-label"><span>Softmax gain (γ)</span><strong id="s3-gamma-val">14.0</strong></div>
-            <input type="range" id="s3-gamma-slider" min="1.7" max="20.0" step="0.1" value="14.0" />
+            <div class="slider-label"><span>Softmax gain (γ)</span><strong id="s3-gamma-val">1.7</strong></div>
+            <input type="range" id="s3-gamma-slider" min="0.5" max="5.0" step="0.1" value="1.7" />
           </div>
           <div class="slider-item">
             <div class="slider-label"><span>Novelty hedge (C)</span><strong id="s3-c-val">4.0</strong></div>
@@ -370,12 +365,6 @@
         <div class="readout-bar orange" id="s3-readout"></div>
       </div>
 
-      <details class="derivation">
-        <summary>Replication note on γ = 1.7 vs. scaled γ</summary>
-        <div class="deriv-body">
-          The printed paper states γ = 1.7, C = 4, ε = 0.1 with normalized weights (Σw<sub>ij</sub> = 1). With 5 active pixels, max net input is 1.0, so literal γ = 1.7 leaves e<sup>1.7</sup> ≪ e<sup>4</sup> (activation &lt; 0.09). Scaling γ = 14.0 illustrates acceleration and buffering in this exploratory sandbox; it is not a quantitative reproduction of Figure 9; drag γ down to 1.7 above to inspect the literal boundary.
-        </div>
-      </details>
 
       <!-- SECTION 5 -->
       <h2 id="sec-5">5. The Big Picture: Amending CLS Theory</h2>
@@ -401,7 +390,7 @@
           <tr>
             <td><strong>How does cortex "know" when to change?</strong></td>
             <td>Fixed small global learning rate</td>
-            <td><strong>Coherent gradients</strong> (EI ≈ 0.94 vs. 0.16) and <strong>familiarity-gated</strong> local firing (e<sup>C</sup>)</td>
+            <td><strong>Coherent gradients</strong> (EI ≈ 0.89 vs. 0.31) and <strong>familiarity-gated</strong> local firing (e<sup>C</sup>)</td>
           </tr>
         </tbody>
       </table>

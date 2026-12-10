@@ -1504,7 +1504,7 @@ function checkWin() {
     addBubble(SOKO_GOAL.c, SOKO_GOAL.r - 0.6, "LOCKED IN!", "#4ade80", "rgba(20,83,45,0.95)");
     playSfx("win");
     document.getElementById("px-note").textContent =
-      "★ STAGE CLEAR! You and your CAN partner pushed coherently into the Fish Drawer (EI ≈ 1.00; in the real Rumelhart network, EI = 0.94). Now try Stage 2 (NM Rival)!";
+      "★ STAGE CLEAR! You and your CAN partner pushed coherently into the Fish Drawer (EI ≈ 1.00; in the supplied 32-seed network results, mean EI ≈ 0.89). Now try Stage 2 (NM Rival)!";
   }
 }
 
@@ -1977,7 +1977,7 @@ document.getElementById("s2-view-select").addEventListener("change", renderSim2P
 /* ============================================================
    SECTION 4: Simulation 3 (Competitive Learning)
    ============================================================ */
-let s3State = { gamma: 14.0, C: 4.0, eps: 0.10, epoch: 105, playing: false, timer: null };
+let s3State = { gamma: 1.7, C: 4.0, eps: 0.10, epoch: 105, playing: false, timer: null };
 let s3Cache = null;
 
 function computeSim3() {
@@ -2020,7 +2020,7 @@ function computeSim3() {
       const { net, a } = hedgedAct(x);
       let win = 0; for (let i = 1; i < 5; i++) if (net[i] > net[win]) win = i;
       const wi = W[win], step = eps * a[win];
-      for (let j = 0; j < 25; j++) wi[j] += step * (x[j] / 5 - wi[j]);
+      for (let j = 0; j < 25; j++) wi[j] += step * (x[j] - wi[j]);
       b[win] -= cStep;
     }
     let change = 0;
@@ -2051,7 +2051,7 @@ function renderSim3Plots() {
     const g = c.getContext("2d");
     for (let r = 0; r < 5; r++) {
       for (let col = 0; col < 5; col++) {
-        const val = Math.min(1, W_ep[u][r * 5 + col] / 0.22);
+        const val = Math.min(1, Math.max(0, W_ep[u][r * 5 + col] / 1.0));
         g.fillStyle = ep < 100
           ? `rgba(44, 160, 44, ${(0.06 + 0.94 * val).toFixed(2)})`
           : `rgba(31, 119, 180, ${(0.06 + 0.94 * val).toFixed(2)})`;
@@ -2139,8 +2139,8 @@ document.getElementById("s3-play-btn").addEventListener("click", () => {
 });
 document.getElementById("s3-reset-btn").addEventListener("click", () => {
   if (s3State.playing) { clearInterval(s3State.timer); s3State.playing = false; document.getElementById("s3-play-btn").textContent = "▷"; }
-  s3State.gamma = 14.0; s3State.C = 4.0; s3State.eps = 0.10; s3State.epoch = 105;
-  document.getElementById("s3-gamma-slider").value = 14.0; document.getElementById("s3-gamma-val").textContent = "14.0";
+  s3State.gamma = 1.7; s3State.C = 4.0; s3State.eps = 0.10; s3State.epoch = 105;
+  document.getElementById("s3-gamma-slider").value = 1.7; document.getElementById("s3-gamma-val").textContent = "1.7";
   document.getElementById("s3-c-slider").value = 4.0; document.getElementById("s3-c-val").textContent = "4.0";
   document.getElementById("s3-eps-slider").value = 0.10; document.getElementById("s3-eps-val").textContent = "0.10";
   document.getElementById("s3-epoch-slider").value = 105;

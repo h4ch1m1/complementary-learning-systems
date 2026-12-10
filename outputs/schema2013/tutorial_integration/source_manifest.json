@@ -10,15 +10,16 @@
     "website/schema_consistent_learning.html": "6c777424f30c8a55e8a9b317340c77e728aa1b3f1cf2ec489d7e5452a30e236d"
   },
   "integrated_files_sha256": {
-    "website/schema_consistent_learning.html": "7843787dde2a4956c2a27648545e68882b159aceef71b9f9062a4eedd46ecc7c",
+    "website/schema_consistent_learning.html": "ddf149b18f102daff5f4653fafd86cdd2f43349538640de4bffe802a5d25aef8",
     "website/schema_tutorial.css": "311b11b8ed1c42a00821c0077020b2dd6d876d861c99b5e87ef39d83a13c19d3",
-    "website/schema_tutorial.js": "b27de4d89241b5254f2ac073d39e4dd262011e33db78254b3a07d61fc5681068",
+    "website/schema_tutorial.js": "efec979d6852d1c493688e318000b8deeb02fbb7d762140a4ce15c9033789e88",
     "website/schema_tutorial_data.js": "14f8359c768af2ada13abf4cb5291934797764b336f8d0f8282b4468de01fd01",
     "website/paper_navigation.js": "be960ff9a129e41d2b30a4e646cfc291233cd0c8fea6d03c1d1c62a3a8224c6a",
     "notebooks/schema2013/build_pilot_web.py": "cfb79176b6a21dff5202224fbf567edcc9b1148d869f20d37608bfc7a2ec9d1b",
-    "notebooks/schema2013/test_tutorial_integration.cjs": "5effa59ffa070c0ca4290b27d7a2d87d157fed4121a3bb1d32709f8a1634488d"
+    "notebooks/schema2013/test_tutorial_integration.cjs": "fd1e7dd90b2f1b616452ce0cb95c50b2b338f4c742fdd58cba53a64907c4b736"
   },
   "unchanged_notebook_and_json": true,
   "browser_data_matches_supplied_json": true,
-  "scientific_validation": "Integration only; supplied tutorial data is a separate run from full_v2. Notebook was not re-executed."
+  "scientific_validation": "Integration only; supplied tutorial data is a separate run from full_v2. Notebook was not re-executed.",
+  "subsequent_patch_manifest": "outputs/schema2013/tutorial_integration/clean_merge_manifest.json"
 }

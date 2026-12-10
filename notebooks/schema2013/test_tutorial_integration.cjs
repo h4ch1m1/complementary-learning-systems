@@ -42,7 +42,18 @@ const url=pathToFileURL(path.join(root,'website/schema_consistent_learning.html'
   for(const value of options){await page.selectOption('#s2-view-select',value);assert.ok((await page.textContent('#s2-readout')).length>20);}
   for(const [id,value] of [['s3-gamma-slider',1.7],['s3-c-slider',5],['s3-eps-slider',.15],['s3-epoch-slider',130]])await slider(id,value);
   assert.equal(await page.locator('#s3-heatmaps > *').count(),5);
-  await page.click('#s3-reset-btn');await page.click('#s3-play-btn');await page.waitForTimeout(180);
+  await page.click('#s3-reset-btn');
+  assert.equal(await page.inputValue('#s3-gamma-slider'),'1.7');
+  assert.equal(await page.evaluate(()=>s3State.gamma),1.7);
+  assert.equal(await page.textContent('#s3-gamma-val'),'1.7');
+  const competitive=await page.evaluate(()=>({
+    bounded:s3Cache.W_hist.every(W=>W.every(row=>Array.from(row).every(v=>Number.isFinite(v)&&v>=0&&v<=1))),
+    endSums:s3Cache.W_hist[199].map(row=>Array.from(row).reduce((a,b)=>a+b,0)),
+    finite:[...s3Cache.dw,...s3Cache.rowAct,...s3Cache.colAct].every(Number.isFinite)
+  }));
+  assert.ok(competitive.bounded&&competitive.finite);
+  assert.ok(competitive.endSums.every(s=>s>1&&s<=5),'x-target learning increases incoming weight sums beyond the old normalized value');
+  await page.click('#s3-play-btn');await page.waitForTimeout(180);
   await route('introduction');assert.equal(await page.evaluate(()=>s3State.playing),false);
   for(const [hash,id] of [['learning','model'],['representations','model'],['plasticity','model'],['freezing','model'],['competitive','model'],['intro','introduction'],['sec-3','model'],['intro-tse','introduction']]){
    await route(hash);assert.equal(await page.locator('.view-section.active').getAttribute('id'),id);
@@ -64,7 +75,7 @@ const url=pathToFileURL(path.join(root,'website/schema_consistent_learning.html'
   await page.screenshot({path:path.join(out,'model-mobile-viewport.png')});
   await page.goto(url+'#sec-4');await page.waitForTimeout(200);assert.equal(await page.locator('.view-section.active').getAttribute('id'),'model');
   assert.deepEqual(errors,[]);
-  checks.push('Four-chapter navigation, two views, deep links, legacy hashes and browser history','Tse animation, 36-output architecture probe, six Sim 1 conditions, sliders/play/reset','Both game modes, all Sim 2 / freezing views, Sim 3 controls and pause on navigation','Local resource links, notebook downloads, file:// loading, 390/768/1024 responsive layouts');
+  checks.push('Four-chapter navigation, two views, deep links, legacy hashes and browser history','Tse animation, 36-output architecture probe, six Sim 1 conditions, sliders/play/reset','Both game modes, all Sim 2 / freezing views, Sim 3 controls and pause on navigation','Sim 3 reset gamma=1.7, finite trajectories, weights in [0,1] and unnormalized incoming sums','Local resource links, notebook downloads, file:// loading, 390/768/1024 responsive layouts');
   fs.writeFileSync(path.join(out,'validation.json'),JSON.stringify({status:'pass',checks,browser_errors:errors,local_links:links.length},null,2));
   console.log(JSON.stringify({status:'pass',checks}));
  }finally{await browser.close();}

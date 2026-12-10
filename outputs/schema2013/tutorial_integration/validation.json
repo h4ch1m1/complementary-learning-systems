@@ -4,8 +4,9 @@
     "Four-chapter navigation, two views, deep links, legacy hashes and browser history",
     "Tse animation, 36-output architecture probe, six Sim 1 conditions, sliders/play/reset",
     "Both game modes, all Sim 2 / freezing views, Sim 3 controls and pause on navigation",
+    "Sim 3 reset gamma=1.7, finite trajectories, weights in [0,1] and unnormalized incoming sums",
     "Local resource links, notebook downloads, file:// loading, 390/768/1024 responsive layouts"
   ],
   "browser_errors": [],
-  "local_links": 18
+  "local_links": 16
 }

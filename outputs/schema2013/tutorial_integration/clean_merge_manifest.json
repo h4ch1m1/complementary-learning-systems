@@ -1,0 +1,18 @@
+{
+  "archive": "schema_consistent_learning_clean.zip",
+  "archive_sha256": "a549741d8b2c48e989a45732812c4d54147279716c09ece3f50443fb93406c55",
+  "source_files": {
+    "website/schema_consistent_learning.html": "00546ddaaebb8bd8185442fcf5f5040f85df93ec48960cdf5db30d5f467ed6bc",
+    "website/schema_tutorial.js": "95744b4d616b5c583992107d31b451afdde8ad033c1a0e0de1982a5a3783fbbc"
+  },
+  "integration_adjustments": [
+    "Synchronize remaining EI text with the supplied mean values.",
+    "Correct normalized-weight prose for the x-target update.",
+    "Keep existing routing, controls and data files."
+  ],
+  "merged_files_sha256": {
+    "website/schema_consistent_learning.html": "ddf149b18f102daff5f4653fafd86cdd2f43349538640de4bffe802a5d25aef8",
+    "website/schema_tutorial.js": "efec979d6852d1c493688e318000b8deeb02fbb7d762140a4ce15c9033789e88"
+  },
+  "validation_report": "outputs/schema2013/tutorial_integration/validation.json"
+}

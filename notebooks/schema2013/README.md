@@ -99,7 +99,7 @@ python -m http.server 8765 --bind 127.0.0.1
 | `notebooks/schema2013/build_pilot_web.py` | 只更新 tutorial 数据 JS，不覆盖整合后的 HTML/CSS/JS |
 | `notebooks/schema2013/test_tutorial_integration.cjs` | 全站接入、交互、本地链接及响应式布局验收 |
 
-用户包的数据不是既有 `full_v2` 批次，本次未混合两套数值或重新执行 notebook。动物路径/IEG 仪表、推箱子属于教学示意。竞争沙盒保留包内默认 γ=14 并明确注明与论文 γ=1.7 不同；不能将沙盒曲线当作原参数图 9 的定量复现。冻结圆点展示汇总计数，不代表可识别的逐种子记录。
+用户包的数据不是既有 `full_v2` 批次，本次未混合两套数值或重新执行 notebook。动物路径/IEG 仪表、推箱子属于教学示意。后续 `schema_consistent_learning_clean.zip` 更新将竞争沙盒默认值改为 γ=1.7，权重更新目标从 `x/5` 改为 `x`，并采用固定 0–1 权重色标；权重和因此不再约束为 1。沙盒仍使用原有偏置步长 0.005 与浏览器随机流，不能与 Python 原参数复现或 `pdptool_end` 批次等同。冻结圆点展示汇总计数，不代表可识别的逐种子记录。
 
 更新 tutorial 数据：`python notebooks/schema2013/build_pilot_web.py`。使用已有 Node/Playwright/Chrome 环境执行 `node notebooks/schema2013/test_tutorial_integration.cjs`，报告与截图保存在 `outputs/schema2013/tutorial_integration/`。
 
